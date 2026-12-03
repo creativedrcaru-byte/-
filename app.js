@@ -1,5 +1,5 @@
 const GOAL_COUNT = 10;
-const DEFAULT_MONTH = "2026-11";
+const DEFAULT_MONTH = "2026-12";
 const EXCLUDED_NAMES_BY_MONTH = {
   "2026-08": new Set([
     "김유현@real___fruits",
